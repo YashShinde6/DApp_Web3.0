@@ -1,0 +1,16 @@
+# Node.js dependencies
+node_modules/
+
+# Common build and output directories
+/dist/
+/build/
+
+# Logs and cache files
+npm-debug.log
+.DS_Store
+.vscode/
+
+# Environment variables and sensitive data
+.env
+.env.local
+.env.production
